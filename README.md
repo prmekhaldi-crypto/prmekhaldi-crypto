@@ -164,7 +164,7 @@ Passionnée par les systèmes bien conçus, les interfaces expressives et tout c
 ## 05 // CONTRIBUTION RACE
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prmekhaldi-crypto/prmekhaldi-crypto/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/prmekhaldi-crypto/prmekhaldi-crypto/gh-pages/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
 </p>
 
 ---
