@@ -150,14 +150,21 @@ Passionnée par les systèmes bien conçus, les interfaces expressives et tout c
 
 ## 04 // LIVE TELEMETRY
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=prmekhaldi-crypto&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=000000&title_color=00D2BE&icon_color=3DF5E6&text_color=FFFFFF&border_color=00D2BE&custom_title=LIVE%20TELEMETRY" alt="GitHub statistics" />
+<table align="center" width="100%">
+<tr>
+<td align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prmekhaldi-crypto&theme=github_dark" alt="GitHub statistics" />
+</td>
+<td align="center">
   <img height="180" src="https://streak-stats.demolab.com?user=prmekhaldi-crypto&background=000000&border=00D2BE&ring=3DF5E6&fire=00D2BE&currStreakLabel=00D2BE&currStreakNum=FFFFFF&sideLabels=C0C0C0&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak statistics" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prmekhaldi-crypto&layout=compact&langs_count=8&hide_border=false&bg_color=000000&title_color=00D2BE&text_color=FFFFFF&border_color=00D2BE" alt="Top languages" />
-</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prmekhaldi-crypto&theme=github_dark" alt="Top languages" />
+</td>
+</tr>
+</table>
 
 ---
 
