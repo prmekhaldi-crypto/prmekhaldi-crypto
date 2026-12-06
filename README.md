@@ -110,7 +110,7 @@ Passionnée par les systèmes bien conçus, les interfaces expressives et tout c
 </td>
 <td align="center">TypeScript · React · TanStack · Vite</td>
 <td align="center">
-  <a href="https://portfolio-roua.lovable.app/">
+  <a href="https://portfolio-roua-roua.vercel.app/">
     <img src="https://img.shields.io/badge/OPEN-00D2BE?style=for-the-badge&labelColor=000000&color=000000" alt="Open Portfolio" />
   </a>
 </td>
